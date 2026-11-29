@@ -1,16 +1,15 @@
 {
   "username": "Aicyraa",
-  "updated_at": "2026-11-28T10:37:04.203988+00:00",
-  "total_contributions": 2585,
-  "active_days": 259,
+  "updated_at": "2026-11-29T10:37:33.269518+00:00",
+  "total_contributions": 2610,
+  "active_days": 257,
   "best_week": 416,
   "current_streak": 3,
   "longest_streak": 72,
-  "total_commits": 2356,
-  "total_prs": 45,
+  "total_commits": 2383,
+  "total_prs": 50,
   "public_repos": 55,
   "weekly_contributions": [
-    7,
     0,
     1,
     11,
@@ -62,7 +61,8 @@
     236,
     95,
     134,
-    82
+    114,
+    0
   ],
   "month_labels": [
     {
@@ -70,128 +70,93 @@
       "month": "Nov"
     },
     {
-      "index": 2,
+      "index": 1,
       "month": "Dec"
     },
     {
-      "index": 6,
+      "index": 5,
       "month": "Jan"
     },
     {
-      "index": 10,
+      "index": 9,
       "month": "Feb"
     },
     {
-      "index": 14,
+      "index": 13,
       "month": "Mar"
     },
     {
-      "index": 19,
+      "index": 18,
       "month": "Apr"
     },
     {
-      "index": 23,
+      "index": 22,
       "month": "May"
     },
     {
-      "index": 28,
+      "index": 27,
       "month": "Jun"
     },
     {
-      "index": 32,
+      "index": 31,
       "month": "Jul"
     },
     {
-      "index": 36,
+      "index": 35,
       "month": "Aug"
     },
     {
-      "index": 41,
+      "index": 40,
       "month": "Sep"
     },
     {
-      "index": 45,
+      "index": 44,
       "month": "Oct"
     },
     {
-      "index": 49,
+      "index": 48,
       "month": "Nov"
     }
   ],
   "languages": [
     {
       "name": "TypeScript",
-      "bytes": 4105239,
-      "pct": 62.47,
+      "bytes": 4524681,
+      "pct": 64.72,
       "color": "#B7A9DE"
     },
     {
       "name": "QML",
       "bytes": 925753,
-      "pct": 14.09,
+      "pct": 13.24,
       "color": "#78A6C2"
     },
     {
       "name": "Python",
       "bytes": 483272,
-      "pct": 7.35,
+      "pct": 6.91,
       "color": "#8FBF9F"
     },
     {
       "name": "JavaScript",
-      "bytes": 409118,
-      "pct": 6.23,
+      "bytes": 409654,
+      "pct": 5.86,
       "color": "#8B877E"
     },
     {
       "name": "CSS",
       "bytes": 340445,
-      "pct": 5.18,
+      "pct": 4.87,
       "color": "#B7A9DE"
     },
     {
       "name": "Java",
       "bytes": 126009,
-      "pct": 1.92,
+      "pct": 1.8,
       "color": "#78A6C2"
     }
   ],
   "daily_contributions": [
-    {
-      "date": "2025-11-23",
-      "count": 4,
-      "level": 1
-    },
-    {
-      "date": "2025-11-24",
-      "count": 3,
-      "level": 1
-    },
-    {
-      "date": "2025-11-25",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2025-11-26",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2025-11-27",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2025-11-28",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2025-11-29",
-      "count": 0,
-      "level": 0
-    },
     {
       "date": "2025-11-30",
       "count": 0,
@@ -2009,8 +1974,13 @@
     },
     {
       "date": "2026-11-28",
-      "count": 31,
-      "level": 2
+      "count": 63,
+      "level": 3
+    },
+    {
+      "date": "2026-11-29",
+      "count": 0,
+      "level": 0
     }
   ]
 }
