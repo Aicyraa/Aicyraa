@@ -1,13 +1,13 @@
 {
   "username": "Aicyraa",
-  "updated_at": "2026-11-29T10:37:33.269518+00:00",
-  "total_contributions": 2610,
-  "active_days": 257,
+  "updated_at": "2026-11-30T11:51:12.246656+00:00",
+  "total_contributions": 2615,
+  "active_days": 258,
   "best_week": 416,
-  "current_streak": 3,
+  "current_streak": 4,
   "longest_streak": 72,
-  "total_commits": 2383,
-  "total_prs": 50,
+  "total_commits": 2380,
+  "total_prs": 51,
   "public_repos": 55,
   "weekly_contributions": [
     0,
@@ -62,7 +62,7 @@
     95,
     134,
     114,
-    0
+    5
   ],
   "month_labels": [
     {
@@ -121,38 +121,38 @@
   "languages": [
     {
       "name": "TypeScript",
-      "bytes": 4524681,
-      "pct": 64.72,
+      "bytes": 4525864,
+      "pct": 65.46,
       "color": "#B7A9DE"
     },
     {
       "name": "QML",
       "bytes": 925753,
-      "pct": 13.24,
+      "pct": 13.39,
       "color": "#78A6C2"
     },
     {
       "name": "Python",
       "bytes": 483272,
-      "pct": 6.91,
+      "pct": 6.99,
       "color": "#8FBF9F"
     },
     {
       "name": "JavaScript",
-      "bytes": 409654,
-      "pct": 5.86,
+      "bytes": 372946,
+      "pct": 5.39,
       "color": "#8B877E"
     },
     {
       "name": "CSS",
-      "bytes": 340445,
-      "pct": 4.87,
+      "bytes": 310298,
+      "pct": 4.49,
       "color": "#B7A9DE"
     },
     {
       "name": "Java",
       "bytes": 126009,
-      "pct": 1.8,
+      "pct": 1.82,
       "color": "#78A6C2"
     }
   ],
@@ -1979,6 +1979,11 @@
     },
     {
       "date": "2026-11-29",
+      "count": 5,
+      "level": 1
+    },
+    {
+      "date": "2026-11-30",
       "count": 0,
       "level": 0
     }
