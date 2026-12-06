@@ -1,6 +1,6 @@
 {
   "username": "Aicyraa",
-  "updated_at": "2026-12-05T10:53:25.286192+00:00",
+  "updated_at": "2026-12-06T10:32:52.845456+00:00",
   "total_contributions": 2615,
   "active_days": 258,
   "best_week": 416,
@@ -10,7 +10,6 @@
   "total_prs": 51,
   "public_repos": 55,
   "weekly_contributions": [
-    0,
     1,
     11,
     19,
@@ -62,60 +61,61 @@
     95,
     134,
     114,
-    5
+    5,
+    0
   ],
   "month_labels": [
     {
       "index": 0,
-      "month": "Nov"
-    },
-    {
-      "index": 1,
       "month": "Dec"
     },
     {
-      "index": 5,
+      "index": 4,
       "month": "Jan"
     },
     {
-      "index": 9,
+      "index": 8,
       "month": "Feb"
     },
     {
-      "index": 13,
+      "index": 12,
       "month": "Mar"
     },
     {
-      "index": 18,
+      "index": 17,
       "month": "Apr"
     },
     {
-      "index": 22,
+      "index": 21,
       "month": "May"
     },
     {
-      "index": 27,
+      "index": 26,
       "month": "Jun"
     },
     {
-      "index": 31,
+      "index": 30,
       "month": "Jul"
     },
     {
-      "index": 35,
+      "index": 34,
       "month": "Aug"
     },
     {
-      "index": 40,
+      "index": 39,
       "month": "Sep"
     },
     {
-      "index": 44,
+      "index": 43,
       "month": "Oct"
     },
     {
-      "index": 48,
+      "index": 47,
       "month": "Nov"
+    },
+    {
+      "index": 52,
+      "month": "Dec"
     }
   ],
   "languages": [
@@ -157,41 +157,6 @@
     }
   ],
   "daily_contributions": [
-    {
-      "date": "2025-11-30",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2025-12-01",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2025-12-02",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2025-12-03",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2025-12-04",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2025-12-05",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2025-12-06",
-      "count": 0,
-      "level": 0
-    },
     {
       "date": "2025-12-07",
       "count": 1,
@@ -2009,6 +1974,11 @@
     },
     {
       "date": "2026-12-05",
+      "count": 0,
+      "level": 0
+    },
+    {
+      "date": "2026-12-06",
       "count": 0,
       "level": 0
     }
