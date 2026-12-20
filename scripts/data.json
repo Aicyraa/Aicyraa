@@ -1,8 +1,8 @@
 {
   "username": "Aicyraa",
-  "updated_at": "2026-12-19T08:05:06.030675+00:00",
-  "total_contributions": 2646,
-  "active_days": 260,
+  "updated_at": "2026-12-20T08:22:40.766435+00:00",
+  "total_contributions": 2635,
+  "active_days": 255,
   "best_week": 416,
   "current_streak": 0,
   "longest_streak": 72,
@@ -10,7 +10,6 @@
   "total_prs": 53,
   "public_repos": 56,
   "weekly_contributions": [
-    11,
     19,
     45,
     52,
@@ -62,7 +61,8 @@
     114,
     5,
     28,
-    4
+    4,
+    0
   ],
   "month_labels": [
     {
@@ -70,51 +70,51 @@
       "month": "Dec"
     },
     {
-      "index": 3,
+      "index": 2,
       "month": "Jan"
     },
     {
-      "index": 7,
+      "index": 6,
       "month": "Feb"
     },
     {
-      "index": 11,
+      "index": 10,
       "month": "Mar"
     },
     {
-      "index": 16,
+      "index": 15,
       "month": "Apr"
     },
     {
-      "index": 20,
+      "index": 19,
       "month": "May"
     },
     {
-      "index": 25,
+      "index": 24,
       "month": "Jun"
     },
     {
-      "index": 29,
+      "index": 28,
       "month": "Jul"
     },
     {
-      "index": 33,
+      "index": 32,
       "month": "Aug"
     },
     {
-      "index": 38,
+      "index": 37,
       "month": "Sep"
     },
     {
-      "index": 42,
+      "index": 41,
       "month": "Oct"
     },
     {
-      "index": 46,
+      "index": 45,
       "month": "Nov"
     },
     {
-      "index": 51,
+      "index": 50,
       "month": "Dec"
     }
   ],
@@ -157,41 +157,6 @@
     }
   ],
   "daily_contributions": [
-    {
-      "date": "2025-12-14",
-      "count": 1,
-      "level": 1
-    },
-    {
-      "date": "2025-12-15",
-      "count": 1,
-      "level": 1
-    },
-    {
-      "date": "2025-12-16",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2025-12-17",
-      "count": 2,
-      "level": 1
-    },
-    {
-      "date": "2025-12-18",
-      "count": 2,
-      "level": 1
-    },
-    {
-      "date": "2025-12-19",
-      "count": 5,
-      "level": 1
-    },
-    {
-      "date": "2025-12-20",
-      "count": 0,
-      "level": 0
-    },
     {
       "date": "2025-12-21",
       "count": 6,
@@ -2009,6 +1974,11 @@
     },
     {
       "date": "2026-12-19",
+      "count": 0,
+      "level": 0
+    },
+    {
+      "date": "2026-12-20",
       "count": 0,
       "level": 0
     }
